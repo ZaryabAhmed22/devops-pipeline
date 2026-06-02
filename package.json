@@ -1,0 +1,13 @@
+{
+  "name": "devops-pipelines",
+  "version": "1.0.0",
+  "description": "CI/CD pipeline",
+  "license": "ISC",
+  "author": "zaryab",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "run": "node index.js",
+    "test": "node test.js"
+  }
+}
